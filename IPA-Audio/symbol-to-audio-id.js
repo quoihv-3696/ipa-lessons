@@ -2,6 +2,7 @@
 // <id> is the <audio data-id> of the source lesson page; that audio is "SOUND n.mp3",
 // the sound of IPA table cell "n)" (comments below). Map by SOUND/cell number,
 // never by the source page's "Button n" numbers: those do not follow the cells.
+// Mouth/lip pictures use the same id: IPA-Audio/mouth/<id>.png, IPA-Audio/lips/<id>.png|gif.
 // Null prototype: lookups like `'constructor' in IPA_AUDIO_ID` stay false.
 window.IPA_AUDIO_ID = Object.assign(Object.create(null), {
   'iː': 2274, 'ɪ': 2343, 'ɛ': 2419, 'ɛː': 2493, 'a': 2544,        // 1-5
