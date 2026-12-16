@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vowels – Lesson 2</title>
+<meta name="claude:search" content="Bản trình chiếu bài giảng phát âm tiếng Anh về nguyên âm, dạng slide cuộn hoặc bấm để sang trang. Có bảng phiên âm IPA bấm để nghe âm từ thư mục âm thanh của người dạy, phần ghi chú nguyên âm đơn và nguyên âm đôi, và các slide luyện tập theo cặp nguyên âm, bài nghe điền từ và bài viết lại từ phiên âm. Tông sáng, xanh da trời chủ đạo, giống một slide deck lớp học.">
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--sky:#3aa7f0;--sky2:#bfe4ff;--skybg:#eef8ff;--ink:#16324a;--mute:#5a7185;--mint:#c9f0e1;--mintd:#1f8a64;--peach:#ffe1cf;--peachd:#d2602a;--sun:#ffe9a6;--line:#d6e7f4;--card:#fff}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;overflow:hidden}
+body{background:#fff;color:var(--ink);font:clamp(15px,1.15vw + .55vh,22px)/1.5 Lexend,system-ui,sans-serif}
+button,label{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,label:focus-within{outline:3px solid var(--sky);outline-offset:3px}
+#deck{height:100%;overflow-y:auto;scroll-snap-type:y mandatory;scroll-behavior:smooth}
+.sl{height:100%;scroll-snap-align:start;scroll-snap-stop:always;display:flex;flex-direction:column;justify-content:center;padding:clamp(20px,5vh,64px) clamp(18px,6vw,96px);position:relative;overflow:hidden}
+h1,h2,h3{margin:0;line-height:1.08;font-weight:600}
+h2{font-size:clamp(30px,3.4vw + 1vh,60px);color:var(--ink)}
+h2 em{font-style:normal;color:var(--sky)}
+.ipa{color:var(--mute)}
+.vl{--c:var(--sky);--cb:var(--skybg)}.vd{--c:var(--peachd);--cb:var(--peach)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}#deck{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div id="deck">
+
+<style>
+.s-title{background:var(--sky);color:#fff}
+.s-title h1{font-size:clamp(54px,9vw,150px);font-weight:700;letter-spacing:-.02em}
+.s-title p{max-width:34ch;font-size:clamp(17px,1.6vw,26px);margin:.6em 0 0;color:#eaf6ff}
+.bubbles span{position:absolute;border-radius:50%;opacity:.9}
+</style>
+<section class="sl s-title">
+  <div class="bubbles" aria-hidden="true"><span style="width:38vmin;height:38vmin;right:-8vmin;top:-10vmin;background:#7cc8f7"></span><span style="width:20vmin;height:20vmin;right:22vmin;bottom:8vmin;background:var(--sun)"></span><span style="width:12vmin;height:12vmin;right:8vmin;bottom:30vmin;background:var(--mint)"></span></div>
+  <div style="position:relative">
+    <h1>VOWELS</h1>
+    <p>Nền tảng phát âm tiếng Anh với hệ thống nguyên âm, khẩu hình miệng và các cặp âm thường xuất hiện trong TOEIC.</p>
+  </div>
+</section>
+
+<style>
+.s-ipa h2{font-size:clamp(24px,2.4vw + .6vh,40px)}
+.ipa-c{--u:clamp(44px,min(7.4vw,8.2vh),92px);display:grid;gap:calc(var(--u)*.22) calc(var(--u)*.5);margin-top:calc(var(--u)*.15)}
+.ipa-r{display:flex;flex-wrap:wrap;gap:calc(var(--u)*.2) calc(var(--u)*.5);align-items:flex-start}
+.grp h3{font-size:calc(var(--u)*.24);font-weight:500;margin-bottom:.3em;color:var(--ink)}
+.cells{display:grid;gap:3px;grid-auto-rows:var(--u)}
+.cell{position:relative;border:0;border-radius:6px;padding:0;display:grid;place-items:center;align-content:center;line-height:1;background:var(--skybg);color:var(--ink)}
+.cell i{position:absolute;left:4px;top:3px;font-style:normal;font-size:calc(var(--u)*.15);color:var(--mute)}
+.cell b{font-size:calc(var(--u)*.4);font-weight:500}
+.cell small{font-size:calc(var(--u)*.16);color:var(--mute);margin-top:.35em}
+.cell small u{text-decoration-thickness:2px;text-underline-offset:2px;text-decoration-color:var(--sky)}
+.cell.h b{font-size:calc(var(--u)*.32)}
+.cell.dp{background:var(--sun)}.cell.vd{background:var(--peach)}.cell.vd small u{text-decoration-color:var(--peachd)}
+.cell.x{background:#eceff2;color:#8a97a3}.cell.x small,.cell.x i{color:#a3adb6}
+.cell:hover{filter:brightness(.95)}
+.cell.on{background:var(--sky)!important;color:#fff}.cell.on small,.cell.on i{color:#e8f5ff}
+.k{border:0;border-radius:12px;min-width:2.6em;min-height:2.3em;padding:0 .4em;font-size:1.05em;background:var(--cb,var(--skybg));color:var(--ink)}
+.k.v{background:var(--skybg)}.k.d{background:var(--mint)}.k.u{background:var(--skybg)}.k.y{background:var(--sun)}
+.chart .k{font-size:1.3em}
+.k:hover{filter:brightness(.95)}
+.k.on{background:var(--sky)!important;color:#fff}
+.cap{font-size:.7em;color:var(--mute);margin:.6em 0 0}
+</style>
+<section class="sl s-ipa">
+  <h2>International <em>Phonetic Alphabet</em></h2>
+  <div class="ipa-c" id="chart"></div>
+  <p class="cap">Bấm vào ô để nghe. Phụ âm: xanh là vô thanh, cam là hữu thanh. Ô xám là âm mở rộng.</p>
+</section>
+
+
+<style>
+.note-k{font-size:.8em;font-weight:600;color:var(--sky);margin-bottom:.4em}
+.big{font-size:clamp(17px,1.5vw + .4vh,26px);max-width:44ch;margin:.8em 0 0}
+.sl-cards{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(14px,3vw,40px);margin-top:1.2em}
+.sl-cards>div{border-radius:24px;padding:1.1em 1.3em}
+.sl-cards h3{font-size:1.25em;margin-bottom:.4em}
+.sl-cards p{margin:.3em 0}
+.eg{display:flex;flex-wrap:wrap;gap:.4em;margin-top:.6em}
+.eg .k{background:#fff}
+.mix{display:flex;flex-wrap:wrap;align-items:center;gap:.6em;margin-top:1.4em;font-size:clamp(22px,2.6vw,42px)}
+.mix .k{font-size:1em}
+.mix span{color:var(--mute)}
+@media(max-width:700px){.sl-cards{grid-template-columns:1fr}}
+</style>
+<section class="sl">
+  <p class="note-k">Important Notes</p>
+  <h2>Monophthongs <em>· nguyên âm đơn</em></h2>
+  <p class="big">Nguyên âm đơn chia thành 2 loại là nguyên âm ngắn và nguyên âm dài. Hai loại có chung khẩu hình miệng.</p>
+  <div class="sl-cards">
+    <div style="background:var(--skybg)"><h3 style="color:var(--sky)">Nguyên âm ngắn</h3><p>Đọc càng nhanh càng tốt.</p><div class="eg" id="eg-s"></div></div>
+    <div style="background:var(--peach)"><h3 style="color:var(--peachd)">Nguyên âm dài</h3><p>Giữ khẩu hình miệng đó và đọc dài ra 1.5 lần.</p><div class="eg" id="eg-l"></div></div>
+  </div>
+</section>
+
+<section class="sl">
+  <p class="note-k">Important Notes</p>
+  <h2>Diphthongs <em>· nguyên âm đôi</em></h2>
+  <p class="big">Nguyên âm đôi được ghép từ 2 nguyên âm đơn. Để đọc nguyên âm đôi, ta đọc nhanh 2 nguyên âm đơn liên tục.</p>
+  <div class="mix" id="mix"></div>
+</section>
+
+<style>
+.s-div{background:var(--skybg);text-align:center;align-items:center}
+.s-div h2{font-size:clamp(56px,9vw,140px);color:var(--sky);font-weight:700}
+.s-div p{font-size:1.3em;margin:.4em 0 0}
+</style>
+<section class="sl s-div">
+  <h2>PRACTICE</h2>
+  <p>Nghe và đọc theo file nhé!</p>
+</section>
+
+<style>
+.pr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(14px,3vw,44px);margin-top:1em;align-items:start}
+.pc{border-radius:24px;padding:1em 1.2em 1.2em;border:2px solid var(--cb)}
+.ph{display:flex;align-items:center;gap:.6em;margin-bottom:.7em}
+.ph .k{font-size:1.8em;min-width:2.4em;min-height:1.7em;background:var(--cb);color:var(--c);font-weight:600}
+.ph .k.on{background:var(--c)!important}
+.ph small{color:var(--mute);font-size:.8em}
+.ws{display:flex;flex-wrap:wrap;gap:.45em}
+.pc .w{font-size:1.15em}
+.ss{display:grid;gap:.5em}
+.ss .w{width:100%}
+.q{background:#fff!important;border:2px dashed var(--sky2)!important}
+.q .a{font-weight:600;color:var(--sky)}
+.q.on .a{color:#fff}
+.tip{margin-top:.8em;font-size:.78em;background:var(--sun);border-radius:14px;padding:.6em .8em}
+.tip .ws{margin-top:.4em}
+.tip .w{background:#fff}
+.pn{font-size:.6em;color:var(--mute)}
+.w{border:0;border-radius:14px;background:var(--skybg);padding:.35em .8em;min-height:44px;text-align:left;line-height:1.3}
+.w:hover{background:var(--sky2)}
+.w.on{background:var(--sky);color:#fff}.w.on .ipa{color:#e8f5ff}
+.w .ipa{display:block;font-size:.72em}
+.pr.one{grid-template-columns:minmax(0,1fr);max-width:900px}
+.dp{--c:#9a6b00;--cb:var(--sun)}
+@media(max-width:700px){.pr{grid-template-columns:1fr}}
+</style>
+<div id="practice" style="display:contents"></div>
+
+<style>
+.bl{border:0;border-bottom:2px solid var(--sky);background:var(--skybg);border-radius:6px 6px 0 0;font:inherit;color:var(--sky);min-width:5.5em;padding:0 .5em;min-height:40px;line-height:1.2}
+.bl:hover{background:var(--sky2)}
+.bl.done{background:none;color:var(--ink);font-weight:600;border-bottom-color:var(--sun);min-width:0}
+.lisbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:1em}
+.lisbar audio{width:min(100%,420px)}
+.lisbtn{border:0;border-radius:999px;background:var(--sky);color:#fff;font-weight:600;padding:0 1.3em;min-height:48px;font-size:18px}
+.lp{font-size:clamp(17px,1.35vw + .5vh,25px);line-height:2.2;max-width:62ch;margin-top:1em}
+.lp b{color:var(--sky);font-size:.75em;font-weight:600}
+.rw{display:grid;gap:.6em;margin-top:1em}
+.rw button{border:0;border-radius:16px;background:var(--skybg);text-align:left;padding:.6em 1em;min-height:44px;font-size:clamp(15px,1.15vw + .4vh,22px)}
+.rw button .ipa{color:var(--ink)}
+.rw button .ans{display:block;color:var(--sky);font-weight:600;margin-top:.2em}
+.rw button.on{background:var(--sky);color:#fff}.rw button.on .ipa,.rw button.on .ans{color:#fff}
+.rw .ans[hidden]{display:none}
+.cap2{font-size:.75em;color:var(--mute);margin-top:.8em}
+</style>
+<section class="sl">
+  <h2>Listening <em>Practice</em></h2>
+  <div class="lisbar"><button class="lisbtn" id="lisbtn">▶ Nghe bài</button><audio id="lis" controls preload="metadata" src="listening-lesson-2.mp3"></audio></div>
+  <p class="lp" id="lp"></p>
+  <p class="cap2">Nghe bài và điền từ còn thiếu. Bấm vào chỗ trống để hiện đáp án.</p>
+</section>
+
+<section class="sl">
+  <h2>Rewrite <em>· viết lại từ phiên âm</em></h2>
+  <div class="rw" id="rw"></div>
+  <p class="cap2">Đọc phiên âm, viết lại thành câu tiếng Anh. Bấm vào từng dòng để xem đáp án gợi ý và nghe.</p>
+</section>
+
+
+</div>
+
+<style>
+.nav{position:fixed;right:clamp(10px,2vw,24px);bottom:clamp(10px,2vh,22px);display:flex;gap:6px;align-items:center;background:#ffffffe6;border:1px solid var(--line);border-radius:999px;padding:4px;font-size:14px;box-shadow:0 4px 18px #16324a14}
+.nav button{border:0;background:var(--skybg);border-radius:50%;width:44px;height:44px;font-size:18px}
+.nav button:hover{background:var(--sky2)}
+.nav span{min-width:4.2em;text-align:center;color:var(--mute)}
+.toast{position:fixed;left:50%;bottom:80px;transform:translateX(-50%);background:var(--ink);color:#fff;border-radius:12px;padding:10px 16px;font-size:14px;max-width:90vw;opacity:0;pointer-events:none;transition:opacity .2s}
+.toast.show{opacity:1}
+.bar{position:fixed;left:0;top:0;height:4px;background:var(--sky);transition:width .25s}
+</style>
+<div class="bar" id="bar"></div>
+<nav class="nav" aria-label="Điều hướng slide"><button id="prev" aria-label="Slide trước">↑</button><span id="cnt">1 / 1</span><button id="next" aria-label="Slide sau">↓</button></nav>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+const VL=new Set(['p','t','k','f','θ','s','ʃ','tʃ','h']);
+const SHORT=new Set(['ɪ','ʌ','ə','æ','ʊ','e','ɒ','a']),DIPH=new Set(['aɪ','aʊ','eɪ','əʊ','ɔɪ','ɪə','ʊə','eə']);
+const vcls=s=>DIPH.has(s)?'dp':SHORT.has(s)?'vl':'vd';
+const vlab=s=>DIPH.has(s)?'Nguyên âm đôi':SHORT.has(s)?'Nguyên âm ngắn':'Nguyên âm dài';
+// slides in the same order as the lesson PDF. w: two-column word slide, s: sentence slide for one sound
+const SL=[
+['w','ɪ',[['Miss','mɪs'],['Visit','ˈvɪz.ɪt'],['Live','lɪv'],['Big','big']],'iː',[['Please','pliːz'],['Tea','tiː'],['see','siː'],['she','ʃiː']]],
+['s','ɪ',[['I miss you so much.','aɪ mɪs ju soʊ mʌʧ'],['I want to visit Vietnam.','aɪ wɑːnt tə ˈvɪz.ɪt Vietnam'],['Where do you live?','wer du ju lɪv?',1],['Wow, it’s too big!','waʊ, ɪts tuː big']]],
+['s','iː',[['Please, sit down.','pliːz, sit daʊn',1],['A cup of tea, please.','ə kʌp əv tiː, pliːz'],['See yah.','siː jɑː'],['She is a teacher.','ʃiː ɪz ə ˈtiːtʃə']]],
+['w','ʌ',[['Up','ʌp'],['umbrella','ʌmˈbrelə'],['Cut','kʌt'],['some','sʌm']],'ə',[['Ago','əˈɡəʊ'],['around','əˈraʊnd'],['about','əˈbaʊt']]],
+['s','ʌ',[['Stand up, please.','stænd ʌp pliːz',1],['I have an umbrella.','aɪ hæv ən ʌmˈbrɛlə'],['She cut the cake.','ʃiː kʌt ðə keɪk'],['I want some water.','aɪ wɒnt sʌm ˈwɔːtər']]],
+['s','ə',[['I saw him two days ago.','aɪ sɔː hɪm tuː deɪz əˈɡoʊ'],['Look around you.','lʊk əˈraʊnd juː'],['Tell me about your day.','tɛl miː əˈbaʊt jʊər deɪ']]],
+['w','æ',[['Add','æd'],['Man','mæn'],['cat','kæt'],['bag','bæg'],['map','mæp']],'ɑː',[['Card','kɑːd'],['start','stɑːt'],['bar','bɑːr'],['far','fɑːr']]],
+['s','æ',[['Add your name here.','æd jʊər neɪm hɪər'],['The man is tall.','ðə mæn ɪz tɔːl'],['I have a cat.','aɪ hæv ə kæt',1],['This is my bag.','ðɪs ɪz maɪ bæɡ'],['Do you have a map?','duː juː hæv ə mæp']]],
+['s','ɑː',[['This is my card.','ðɪs ɪz maɪ kɑːrd'],['Let’s start now.','lɛts stɑːrt naʊ',1],['He is at the bar.','hiː ɪz æt ðə bɑːr'],['Is it far from here?','ɪz ɪt fɑːr frɒm hɪər']]],
+['w','ʊ',[['Put','pʊt'],['good','ɡʊd'],['woman','ˈwʊmən']],'uː',[['Soon','suːn'],['food','fuːd'],['remove','rɪˈmuːv']]],
+['w','ɜː',[['Earn','ɜːn'],['Learn','lɜːn'],['work','wɜːk']],'e',[['Egg','eg'],['Check','tʃek'],['head','hed']]],
+['w','ɔː',[['Or','ɔːr'],['Launch','lɔːntʃ'],['for','fɔː']],'ɒ',[['Hot','hɒt'],['dog','dɒɡ'],['sorry','ˈsɒri'],['clock','klɒk']]],
+['w','aɪ',[['I','aɪ'],['ice','aɪs'],['Ride','raɪd'],['high','haɪ'],['like','laɪk'],['night','naɪt'],['Why','waɪ'],['try','traɪ'],['my','maɪ'],['by','baɪ']],'aʊ',[['Out','aʊt'],['Sound','saʊnd'],['mouse','maʊs'],['round','raʊnd'],['Allow','əˈlaʊ'],['how','haʊ'],['now','naʊ']]],
+['w','eɪ',[['Eight','eɪt'],['Rain','reɪn'],['plane','pleɪn'],['wait','weɪt'],['Stay','steɪ'],['grey','ɡreɪ']],'əʊ',[['Old','əʊld'],['Road','rəʊd'],['boat','bəʊt'],['both','bəʊθ'],['phone','fəʊn'],['Go','ɡəʊ'],['window','ˈwɪndəʊ'],['show','ʃəʊ']]],
+['w','ɔɪ',[['Oil','ɔɪl'],['Voice','vɔɪs'],['choice','tʃɔɪs'],['noisy','ˈnɔɪzi'],['Toy','tɔɪ'],['boy','bɔɪ'],['enjoy','ɪnˈdʒɔɪ'],['destroy','dɪˈstrɔɪ']],'ɪə',[['Ear','ɪər'],['Hear','hɪə'],['beer','bɪə'],['really','ˈrɪəli'],['career','kəˈrɪə'],['Tear','teər'],['year','jɪə'],['clear','klɪə']]],
+['w','ʊə',[['Tour','tʊə'],['sure','ʃʊə']],'eə',[['Air','eər'],['Care','keə'],['hair','heə'],['share','ʃeə'],['wear','weə']]]
+];
+const ANS=['teacher','see','speak','lives','work','busy','date','kiss','abroad','miss'];
+const LISTEN='Miss Henni is an English _(1). We _(2) her at school every day. She can _(3) English, Japanese, and Korean. She was born in Thanh Hoa City, but now she _(4) in Hanoi for _(5). She is very _(6) with her job, so she doesn’t have time to _(7) anyone—she hasn’t even had her first _(8) yet. In the next five years, she is going to study _(9). I will _(10) her so much.';
+// answer key derived from the transcription; mark as suggested
+const REWRITE=[
+['maɪ neɪm ɪz ˈpiːtə. aɪ æm naɪn jɪəz əʊld. aɪ æm ə ˈstjuːdənt.','My name is Peter. I am nine years old. I am a student.'],
+['ɪn maɪ friː taɪm, aɪ lʌv ˈpleɪɪŋ ɡeɪmz, ˈstʌdiɪŋ ˈɪŋɡlɪʃ ænd ˈwɒtʃɪŋ ˌtiːˈviː.','In my free time, I love playing games, studying English and watching TV.'],
+['ɪn ðə ˈmɔːnɪŋ, aɪ ˈɒf(ə)n hæv ˈsænwɪdʒ fɔː maɪ ˈbrɛkfəst.','In the morning, I often have sandwich for my breakfast.'],
+['ðɛn, aɪ ɡəʊ tuː skuːl baɪ maɪ ˈbaɪsɪkl.','Then, I go to school by my bicycle.'],
+['æt 5 piː.ɛm, aɪ ɡəʊ həʊm ænd hæv ˈdɪnə wɪð maɪ ˈfæmɪli.','At 5 p.m., I go home and have dinner with my family.'],
+['aɪ ˈɔːlweɪz ɡəʊ tuː bɛd æt 10 piː.ɛm.','I always go to bed at 10 p.m.']
+];
+// [number, symbol, example (_underlined_ part), col, row, width in half-columns, kind]  kind: m vowel, dp diphthong, c consonant, x extra
+const IPA=[
+ [['Monophthongs',3,4,[[1,'iː','b_ea_n',1,1],[6,'uː','m_oo_n',3,1],[11,'ʊ','sh_oo_k',5,1],[2,'ɪ','t_i_p',1,2],[7,'ə','th_e_',3,2,1],[8,'əː','s_ir_',4,2,1],[12,'ɔː','sh_ore_',5,2],[3,'ɛ','m_e_t',1,3,1],[4,'ɛː','h_air_',2,3,1],[9,'ʌ','f_u_n',3,3],[13,'ɒ','l_o_ck',5,3],[5,'a','p_a_n',1,4],[10,'ɑː','c_ar_d',3,4]],'m'],
+  ['Diphthongs',3,3,[[14,'ɪə','d_ear_',1,1],[20,'ʊə','c_u_rious',5,1,0,'x'],[15,'eɪ','s_a_me',1,2],[17,'əʊ','g_o_',3,2],[19,'ɔɪ','ch_oi_ce',5,2],[16,'aʊ','l_ou_d',1,3],[18,'ʌɪ','h_i_de',3,3]],'dp']],
+ [['Fricatives',5,2,[[21,'f','_f_irst',1,1],[23,'θ','_th_ick',3,1],[25,'s','_s_aw',5,1],[27,'ʃ','_s_ure',7,1],[29,'h','_h_ard',9,1],[22,'v','_v_an',1,2],[24,'ð','_th_ese',3,2],[26,'z','_z_en',5,2],[28,'ʒ','ca_s_ual',7,2]],'c'],
+  ['Plosives',4,2,[[30,'p','_p_ick',1,1],[32,'t','_t_eam',3,1],[34,'k','_c_ode',5,1],[45,'ʔ','wi_tn_ess',7,1,0,'x'],[31,'b','_b_ed',1,2],[33,'d','_d_ine',3,2],[35,'g','_g_et',5,2]],'c'],
+  ['Affricates',1,2,[[36,'tʃ','_ch_oose',1,1],[37,'dʒ','_j_et',1,2]],'c']],
+ [['Approximants',3,1,[[38,'w','_w_atch',1,1],[39,'r','_r_ug',3,1],[40,'j','_y_et',5,1]],'c'],
+  ['Lateral Approximants',2,1,[[41,'l','_l_ook',1,1],[46,'ɫ','ta_ll_',3,1,0,'x']],'c'],
+  ['Nasals',3,1,[[42,'m','_m_ode',1,1],[43,'n','_n_eck',3,1],[44,'ŋ','so_ng_',5,1]],'c']]
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const cls=s=>VL.has(s)?'vl':'vd';
+const key=s=>`<button class="k ${cls(s)}" data-ph="${esc(s)}" aria-label="âm /${esc(s)}/">/${esc(s)}/</button>`;
+
+const vkey=s=>`<button class="k ${vcls(s)}" data-ph="${esc(s)}" aria-label="âm /${esc(s)}/">/${esc(s)}/</button>`;
+const W=a=>`<div class="ws">${a.map(w=>`<button class="w" data-say="${esc(w[0].toLowerCase())}">${esc(w[0])}<span class="ipa">/${esc(w[1])}/</span></button>`).join('')}</div>`;
+const S=a=>`<div class="ss">${a.map(s=>s[2]?`<button class="w q" data-q="${esc(s[0])}"><span class="a">???</span><span class="ipa">/${esc(s[1])}/</span></button>`:`<button class="w" data-say="${esc(s[0])}">${esc(s[0])}<span class="ipa">/${esc(s[1])}/</span></button>`).join('')}</div>`;
+const col=(s,body)=>`<div class="pc ${vcls(s)}"><div class="ph">${vkey(s)}<small>${vlab(s)}</small></div>${body}</div>`;
+const grp=s=>DIPH.has(s)?'DIPHTHONGS':'MONOPHTHONGS';
+let html='';
+for(const x of SL){
+  if(x[0]==='w')html+=`<section class="sl"><h2>Practice <span class="pn">${grp(x[1])} · /${esc(x[1])}/ – /${esc(x[3])}/</span></h2><div class="pr">${col(x[1],W(x[2]))}${col(x[3],W(x[4]))}</div></section>`;
+  else html+=`<section class="sl"><h2>Practice <span class="pn">${grp(x[1])} · /${esc(x[1])}/ · câu</span></h2><div class="pr one">${col(x[1],S(x[2]))}</div></section>`;
+}
+document.getElementById('practice').outerHTML=html;
+const ex=w=>esc(w).split('_').map((t,i)=>i%2?`<u>${t}</u>`:t).join('');
+const cell=([n,s,w,c,r,half,x],k)=>{const kind=x||(k==='c'?cls(s):k);return `<button class="cell ${kind}${half?' h':''}" style="grid-column:${c}/span ${half?1:2};grid-row:${r}" data-ph="${esc(s)}" aria-label="${n}. /${esc(s)}/, ${esc(w.replace(/_/g,''))}"><i>${n}</i><b>${esc(s)}</b><small>${ex(w)}</small></button>`};
+document.getElementById('chart').innerHTML=IPA.map(row=>`<div class="ipa-r">${row.map(([name,cols,rows,cs,k])=>`<div class="grp"><h3>${name}</h3><div class="cells" style="grid-template-columns:repeat(${cols*2},calc(var(--u)/2))">${cs.map(c=>cell(c,k)).join('')}</div></div>`).join('')}</div>`).join('');
+document.getElementById('eg-s').innerHTML=['ɪ','e','æ','ʌ','ɒ','ʊ','ə'].map(vkey).join('');
+document.getElementById('eg-l').innerHTML=['iː','ɑː','ɔː','uː','ɜː'].map(vkey).join('');
+document.getElementById('mix').innerHTML=[['ɪ','ə','ɪə'],['e','ɪ','eɪ'],['ə','ʊ','əʊ'],['a','ʊ','aʊ']].map(([x,y,z])=>`${vkey(x)}<span>+</span>${vkey(y)}<span>→</span>${vkey(z)}`).join('<span style="width:100%"></span>');
+document.getElementById('lp').innerHTML=esc(LISTEN).replace(/_\((\d+)\)/g,(m,n)=>`<button class="bl" data-a="${esc(ANS[n-1])}" aria-label="Chỗ trống ${n}, bấm để xem đáp án">(${n})</button>`);
+document.getElementById('rw').innerHTML=REWRITE.map(([i,t])=>`<button data-rw="${esc(t)}"><span class="ipa">/${esc(i)}/</span><span class="ans" hidden>${esc(t)}</span></button>`).join('');
+// listening track: listening-lesson-2.mp3 next to this file
+const lis=document.getElementById('lis'),lisbtn=document.getElementById('lisbtn');
+lisbtn.onclick=()=>{if(lis.paused){if(ok)speechSynthesis.cancel();lis.play().catch(()=>msg('Không tìm thấy file listening-lesson-2.mp3 đặt cạnh file này.'))}else lis.pause()};
+lis.onplay=()=>lisbtn.textContent='❚❚ Tạm dừng';lis.onpause=lis.onended=()=>lisbtn.textContent='▶ Nghe bài';
+// audio from the IPA-Audio folder next to this file
+const toast=document.getElementById('toast');let tt;
+function msg(t){toast.textContent=t;toast.classList.add('show');clearTimeout(tt);tt=setTimeout(()=>toast.classList.remove('show'),2600)}
+let player=null,cur=null;
+function on(el){if(cur)cur.classList.remove('on');cur=el;if(el)el.classList.add('on')}
+function playPh(s,el){
+  if(ok)speechSynthesis.cancel();
+  if(player)player.pause();
+  // IPA-Audio/<symbol>.mp3, trying common spellings of the same symbol
+  const ALIAS={'e':'ɛ','æ':'a','ɜː':'əː','eə':'ɛː','aɪ':'ʌɪ','ʌɪ':'aɪ','ɛ':'e','a':'æ','əː':'ɜː','ɛː':'eə'};
+  const src=[...new Set([s,ALIAS[s]||s,s.replace(/g/g,'ɡ'),s.replace(/r/g,'ɹ'),s.replace(/ː/g,':')])].map(n=>'IPA-Audio/'+encodeURIComponent(n)+'.mp3');
+  on(el);
+  const fail=()=>{el.classList.remove('on');msg('Không tìm thấy âm /'+s+'/. Kiểm tra thư mục IPA-Audio đặt cạnh file này.')};
+  const tryAt=i=>{if(i>=src.length)return fail();const a=new Audio(src[i]);player=a;a.onended=()=>el.classList.remove('on');a.onerror=()=>{if(player===a)tryAt(i+1)};a.play().catch(e=>{if(e.name==='NotAllowedError')fail()})};
+  tryAt(0);
+}
+// words and sentences: browser voice, British first
+const ok='speechSynthesis' in window;let voice=null;
+function pickVoice(){const v=speechSynthesis.getVoices().filter(v=>/^en/i.test(v.lang));voice=v.find(v=>/GB/i.test(v.lang))||v[0]||null}
+if(ok){pickVoice();speechSynthesis.onvoiceschanged=pickVoice}
+function say(t,el){
+  if(!ok){msg('Trình duyệt này không đọc được thành tiếng.');return}
+  if(player)player.pause();
+  speechSynthesis.cancel();
+  const u=new SpeechSynthesisUtterance(t);u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=.85;
+  on(el);u.onend=u.onerror=()=>el.classList.remove('on');speechSynthesis.speak(u);
+}
+
+// slide navigation
+const deck=document.getElementById('deck'),sl=[...deck.querySelectorAll('.sl')],cnt=document.getElementById('cnt'),bar=document.getElementById('bar');
+let idx=0;
+function upd(){cnt.textContent=`${idx+1} / ${sl.length}`;bar.style.width=`${(idx+1)/sl.length*100}%`}
+const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting&&e.intersectionRatio>.6){idx=sl.indexOf(e.target);upd()}},{root:deck,threshold:[.6]});
+sl.forEach(s=>io.observe(s));
+function go(i){i=Math.max(0,Math.min(sl.length-1,i));sl[i].scrollIntoView({block:'start'});idx=i;upd()}
+document.getElementById('next').onclick=e=>{e.stopPropagation();go(idx+1)};
+document.getElementById('prev').onclick=e=>{e.stopPropagation();go(idx-1)};
+document.addEventListener('keydown',e=>{
+  if(e.target.closest('input'))return;
+  if(['ArrowDown','ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();go(idx+1)}
+  else if(['ArrowUp','ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();go(idx-1)}
+  else if(e.key==='Home')go(0);else if(e.key==='End')go(sl.length-1);
+});
+deck.addEventListener('click',e=>{
+  const q=e.target.closest('[data-q]');
+  if(q){const a=q.querySelector('.a');if(a.textContent==='???'){a.textContent=q.dataset.q;q.dataset.say=q.dataset.q}}
+  const k=e.target.closest('.bl');if(k){k.textContent=k.dataset.a;k.classList.add('done');return}
+  const r=e.target.closest('[data-rw]');if(r){r.querySelector('.ans').hidden=false;say(r.dataset.rw,r);return}
+  const p=e.target.closest('[data-ph]');if(p){playPh(p.dataset.ph,p);return}
+  const w=e.target.closest('[data-say]');if(w){say(w.dataset.say,w);return}
+  if(e.target.closest('button,label,input,a,audio'))return;
+  go(idx+1);
+});
+upd();
+}
+</script>
+</body>
+</html>
