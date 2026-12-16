@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S/ES/ED – Lesson 3</title>
+<meta name="claude:search" content="Bản trình chiếu bài giảng phát âm tiếng Anh về quy tắc đọc đuôi s/es và ed, giản lược từ và nối âm, dạng slide cuộn hoặc bấm để sang trang. Người học bấm vào ký hiệu để nghe âm, bấm vào từ và câu ví dụ để nghe giọng Anh. Tông sáng, xanh da trời chủ đạo, giống một slide deck lớp học.">
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--sky:#3aa7f0;--sky2:#bfe4ff;--skybg:#eef8ff;--ink:#16324a;--mute:#5a7185;--mint:#c9f0e1;--mintd:#1f8a64;--peach:#ffe1cf;--peachd:#d2602a;--sun:#ffe9a6;--line:#d6e7f4;--card:#fff}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;overflow:hidden}
+body{background:#fff;color:var(--ink);font:clamp(15px,1.15vw + .55vh,22px)/1.5 Lexend,system-ui,sans-serif}
+button,label{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,label:focus-within{outline:3px solid var(--sky);outline-offset:3px}
+#deck{height:100%;overflow-y:auto;scroll-snap-type:y mandatory;scroll-behavior:smooth}
+.sl{height:100%;scroll-snap-align:start;scroll-snap-stop:always;display:flex;flex-direction:column;justify-content:center;padding:clamp(20px,5vh,64px) clamp(18px,6vw,96px);position:relative;overflow:hidden}
+h1,h2,h3{margin:0;line-height:1.08;font-weight:600}
+h2{font-size:clamp(30px,3.4vw + 1vh,60px);color:var(--ink)}
+h2 em{font-style:normal;color:var(--sky)}
+.ipa{color:var(--mute)}
+.vl{--c:var(--sky);--cb:var(--skybg)}.vd{--c:var(--peachd);--cb:var(--peach)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}#deck{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div id="deck">
+
+<style>
+.s-title{background:var(--sky);color:#fff}
+.s-title .tag{display:inline-block;background:#fff;color:var(--sky);border-radius:999px;padding:.2em .9em;font-size:.85em;font-weight:600;margin-bottom:1em}
+.s-title h1{font-size:clamp(40px,6.4vw,110px);font-weight:700;letter-spacing:-.01em;line-height:1.05}
+.s-title h1 span{display:block;color:#dff2ff}
+.s-title p{font-size:clamp(17px,1.6vw,26px);margin:.8em 0 0;color:#eaf6ff}
+.bubbles span{position:absolute;border-radius:50%;opacity:.9}
+</style>
+<section class="sl s-title">
+  <div class="bubbles" aria-hidden="true"><span style="width:38vmin;height:38vmin;right:-8vmin;top:-10vmin;background:#7cc8f7"></span><span style="width:20vmin;height:20vmin;right:22vmin;bottom:8vmin;background:var(--sun)"></span><span style="width:12vmin;height:12vmin;right:8vmin;bottom:30vmin;background:var(--mint)"></span></div>
+  <div style="position:relative">
+    <span class="tag">Ms Lien TOEIC</span>
+    <h1>QUY TẮC ĐỌC S/ES/ED<span>ĐỌC GIẢN LƯỢC ÂM</span></h1>
+    <p>By Ms Lien TOEIC</p>
+  </div>
+</section>
+
+<style>
+.k{border:0;border-radius:12px;min-width:2.6em;min-height:2.3em;padding:0 .4em;font-size:1.05em;background:var(--cb,var(--skybg));color:var(--ink)}
+.k:hover{filter:brightness(.95)}
+.k.on{background:var(--sky)!important;color:#fff}
+.big{font-size:clamp(17px,1.5vw + .4vh,26px);max-width:52ch;margin:.8em 0 0}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(14px,3vw,40px);margin-top:1.2em}
+.two>div{border-radius:24px;padding:1.1em 1.3em;background:var(--cb)}
+.two h3{font-size:1.25em;color:var(--c);margin-bottom:.4em}
+.two p{margin:.2em 0 .7em}
+.syms{display:flex;flex-wrap:wrap;gap:.4em}
+.syms .k{background:#fff}
+.cap{font-size:.75em;color:var(--mute);margin-top:.9em}
+@media(max-width:700px){.two{grid-template-columns:1fr}}
+</style>
+<section class="sl">
+  <h2>NOTE</h2>
+  <p class="big">Trước khi tìm hiểu quy tắc đọc s/es và ed, các bạn cần nắm rõ những định nghĩa sau:</p>
+  <div class="two">
+    <div class="vd"><h3>(1) Âm hữu thanh</h3><p>Gồm toàn bộ các nguyên âm và các phụ âm:</p><div class="syms" id="sym-vd"></div></div>
+    <div class="vl"><h3>(2) Âm vô thanh</h3><p>Gồm các phụ âm:</p><div class="syms" id="sym-vl"></div></div>
+  </div>
+  <p class="cap">Bấm vào ký hiệu để nghe âm.</p>
+</section>
+
+<style>
+.rules{display:grid;gap:.8em;margin-top:1.2em;max-width:900px}
+.rule{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:1em;align-items:center;border-radius:20px;padding:.8em 1.1em;background:var(--cb)}
+.rule b{background:#fff;border-radius:999px;padding:.2em .8em;font-size:.8em;white-space:nowrap}
+.rule p{margin:0}
+.rule .end{font-size:1.5em;font-weight:600;color:var(--c);white-space:nowrap}
+.rule.dp{--c:#9a6b00;--cb:var(--sun)}
+@media(max-width:700px){.rule{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sl">
+  <h2>Quy tắc đọc <em>S/ES</em></h2>
+  <div class="rules">
+    <div class="rule vl"><b>Quy tắc 1</b><p>Nếu từ có âm cuối là âm vô thanh (unvoiced) thì s/es phát âm là /s/.</p><span class="end">/s/</span></div>
+    <div class="rule vd"><b>Quy tắc 2</b><p>Nếu từ có âm cuối là âm hữu thanh (voiced) thì s/es phát âm là /z/.</p><span class="end">/z/</span></div>
+    <div class="rule dp"><b>Quy tắc 3</b><p>Nếu từ có âm cuối là một trong những âm sau: /s/ – /z/ – /ʃ/ – /ʒ/ – /tʃ/ – /dʒ/ thì -s / -es được phát âm là /ɪz/.</p><span class="end">/ɪz/</span></div>
+  </div>
+</section>
+
+<style>
+.ex{display:grid;gap:.9em;margin-top:1.2em;max-width:1100px;font-size:1.35em}
+.exr{display:grid;grid-template-columns:9em minmax(0,1fr);gap:1em;align-items:center}
+.pill{border-radius:999px;padding:.35em .9em;background:var(--cb);color:var(--c);font-weight:600;font-size:.85em;line-height:1.25}
+.pill small{display:block;font-weight:400;font-size:.8em;color:var(--ink)}
+.pill.dp{--c:#9a6b00;--cb:var(--sun)}
+.w{border:0;border-radius:14px;background:var(--skybg);padding:.35em .9em;min-height:44px;text-align:left;line-height:1.3}
+.w:hover{background:var(--sky2)}
+.w.on{background:var(--sky);color:#fff}.w.on .ipa{color:#e8f5ff}
+.w .ipa{display:block;font-size:.72em}
+.chg{display:flex;flex-wrap:wrap;align-items:center;gap:.7em;font-size:1.15em}
+.chg .w{font-size:1em;font-weight:600}
+.chg .ipa{font-size:.9em}
+.chg i{font-style:normal;color:var(--sky)}
+.chg strong{color:var(--ink);font-weight:600}
+.chg strong u{text-decoration:none;background:var(--sun);border-radius:4px;padding:0 2px}
+@media(max-width:700px){.exr{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sl">
+  <h2>Practice <em>· s/es</em></h2>
+  <div class="ex" id="ex-s"></div>
+  <p class="cap">Bấm vào từ để nghe.</p>
+</section>
+
+<section class="sl">
+  <h2>Quy tắc đọc <em>ED</em></h2>
+  <div class="rules">
+    <div class="rule vl"><b>Quy tắc 1</b><p>Nếu từ có âm cuối là vô thanh (unvoiced, trừ /t/) thì ed đọc là /t/.</p><span class="end">/t/</span></div>
+    <div class="rule vd"><b>Quy tắc 2</b><p>Nếu từ có âm cuối là hữu thanh (voiced, trừ /d/) thì ed đọc là /d/.</p><span class="end">/d/</span></div>
+    <div class="rule dp"><b>Quy tắc 3</b><p>Nếu từ có âm cuối là /t/ hoặc /d/ thì ed đọc là /ɪd/.</p><span class="end">/ɪd/</span></div>
+  </div>
+</section>
+
+<style>
+.ed{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,28px);margin-top:1.1em}
+.edc{border-radius:24px;background:var(--cb);padding:1em 1.1em 1.2em}
+.edc.dp{--c:#9a6b00;--cb:var(--sun)}
+.edc h3{display:flex;align-items:baseline;gap:.5em;font-size:1.5em;color:var(--c);margin-bottom:.6em}
+.edc h3 small{font-size:.5em;color:var(--ink);font-weight:400}
+.edc .ws{display:grid;gap:.45em}
+.edc .w{background:#fff;width:100%;font-size:1.05em}
+.edc .w:hover{filter:brightness(.97)}
+.edc .w.on{background:var(--sky)}
+.sub{font-size:.85em;color:var(--mute);margin:.3em 0 0}
+@media(max-width:700px){.ed{grid-template-columns:1fr}}
+</style>
+<section class="sl">
+  <h2>Practice <em>· âm cuối “ed”</em></h2>
+  <div class="ed" id="ed"></div>
+  <p class="cap">Bấm vào từ để nghe. Phiên âm là của từ gốc, để xác định âm cuối.</p>
+</section>
+
+<style>
+.red{width:100%;border-collapse:collapse;margin-top:1em;font-size:clamp(14px,1.05vw + .4vh,20px)}
+.red td{padding:.35em .6em;border-bottom:1px solid var(--line);vertical-align:middle}
+.red td:first-child{color:var(--mute)}
+.red .c{font-weight:600}
+.red .w{background:none;padding:.2em .4em;min-height:40px;font-size:1em}
+.red .w:hover{background:var(--skybg)}
+.red .w.on{background:var(--sky)}
+.red .w b{color:var(--sky)}.red .w.on b{color:#fff}
+.red .ipa{white-space:nowrap}
+@media(max-width:700px){.red td:first-child{display:none}}
+</style>
+<section class="sl">
+  <h2>Giản lược từ <em>· word reduction</em></h2>
+  <table class="red"><tbody id="red"></tbody></table>
+  <p class="cap">Bấm vào dạng rút gọn hoặc câu ví dụ để nghe.</p>
+</section>
+
+<style>
+.box{border-radius:24px;background:var(--skybg);padding:.9em 1.3em;font-size:1.15em;max-width:30em;margin-top:1em}
+.lk{display:grid;gap:.8em;margin-top:1.2em;font-size:1.25em}
+.lkr{display:flex;flex-wrap:wrap;align-items:center;gap:.6em}
+.lkr .w{font-weight:600;font-size:1.05em}
+.lkr i{font-style:normal;color:var(--sky)}
+.lkr .ipa{font-size:1em;color:var(--ink)}
+.lkr .ipa.fin{background:var(--sun);border-radius:8px;padding:.1em .45em}
+.lkr del{color:var(--peachd);text-decoration-thickness:2px}
+</style>
+<section class="sl">
+  <h2>Quy tắc <em>nối âm</em></h2>
+  <p class="box">Nối âm giữa phụ âm cuối của từ trước và nguyên âm đầu của từ sau.</p>
+  <div class="lk" id="lk1"></div>
+</section>
+
+<section class="sl">
+  <h2>Quy tắc <em>nối âm</em></h2>
+  <p class="box">Phụ âm /t/ và /d/ được lược bỏ khi liền trước và liền sau nó là các phụ âm khác.</p>
+  <div class="lk" id="lk2"></div>
+  <p class="cap">Chữ gạch màu cam là âm bị lược bỏ.</p>
+</section>
+
+<section class="sl s-title">
+  <div class="bubbles" aria-hidden="true"><span style="width:38vmin;height:38vmin;right:-8vmin;top:-10vmin;background:#7cc8f7"></span><span style="width:20vmin;height:20vmin;right:22vmin;bottom:8vmin;background:var(--sun)"></span><span style="width:12vmin;height:12vmin;right:8vmin;bottom:30vmin;background:var(--mint)"></span></div>
+  <div style="position:relative">
+    <span class="tag">Ms Lien TOEIC</span>
+    <h1>Thank You for<span>Your attention</span></h1>
+    <p>@english.with.lyn</p>
+  </div>
+</section>
+
+</div>
+
+<style>
+.nav{position:fixed;right:clamp(10px,2vw,24px);bottom:clamp(10px,2vh,22px);display:flex;gap:6px;align-items:center;background:#ffffffe6;border:1px solid var(--line);border-radius:999px;padding:4px;font-size:14px;box-shadow:0 4px 18px #16324a14}
+.nav button{border:0;background:var(--skybg);border-radius:50%;width:44px;height:44px;font-size:18px}
+.nav button:hover{background:var(--sky2)}
+.nav span{min-width:4.2em;text-align:center;color:var(--mute)}
+.toast{position:fixed;left:50%;bottom:80px;transform:translateX(-50%);background:var(--ink);color:#fff;border-radius:12px;padding:10px 16px;font-size:14px;max-width:90vw;opacity:0;pointer-events:none;transition:opacity .2s}
+.toast.show{opacity:1}
+.bar{position:fixed;left:0;top:0;height:4px;background:var(--sky);transition:width .25s}
+</style>
+<div class="bar" id="bar"></div>
+<nav class="nav" aria-label="Điều hướng slide"><button id="prev" aria-label="Slide trước">↑</button><span id="cnt">1 / 1</span><button id="next" aria-label="Slide sau">↓</button></nav>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const VD=['b','d','g','v','ð','z','ʒ','dʒ','m','n','ŋ','l','r','j','w'],VL=['p','t','k','f','θ','s','ʃ','tʃ'];
+const key=(s,c)=>`<button class="k ${c}" data-ph="${esc(s)}" aria-label="âm /${esc(s)}/">/${esc(s)}/</button>`;
+document.getElementById('sym-vd').innerHTML=VD.map(s=>key(s,'')).join('');
+document.getElementById('sym-vl').innerHTML=VL.map(s=>key(s,'')).join('');
+
+// s/es practice: [ending, label, kind, word, base IPA, new IPA with the added ending marked by _]
+const SES=[['/s/','Vô thanh','vl','breaks','breɪk','breɪk_s_'],['/z/','Hữu thanh','vd','flies','flaɪ','flaɪ_z_'],['/ɪz/','/s/ – /z/ – /ʃ/ – /ʒ/ – /tʃ/ – /dʒ/','dp','raises','reɪz','reɪz_ɪz_']];
+const mk=t=>esc(t).split('_').map((x,i)=>i%2?`<u>${x}</u>`:x).join('');
+document.getElementById('ex-s').innerHTML=SES.map(([e,l,c,w,a,b])=>`<div class="exr"><span class="pill ${c}">${e}<small>${l}</small></span><div class="chg"><button class="w" data-say="${w}">${w}</button><span class="ipa">/${esc(a)}/</span><i>→</i><strong>/${mk(b)}/</strong></div></div>`).join('');
+
+// ed practice
+const ED=[['/t/','Âm vô thanh','vl',[['Stopped','stɒp'],['Watched','wɒtʃ'],['Washed','wɒʃ'],['Pushed','pʊʃ']]],
+ ['/d/','Âm hữu thanh','vd',[['Loved','lʌv'],['Banned','bæn'],['Allowed','əˈlaʊ'],['Cried','kraɪ']]],
+ ['/ɪd/','/t/ và /d/','dp',[['Wanted','wɒnt'],['Needed','niːd'],['Added','æd'],['Invited','ɪnˈvaɪt']]]];
+document.getElementById('ed').innerHTML=ED.map(([e,l,c,ws])=>`<div class="edc ${c}"><h3>${e}<small>${l}</small></h3><div class="ws">${ws.map(([w,i])=>`<button class="w" data-say="${w.toLowerCase()}">${w}<span class="ipa">/${esc(i)}/</span></button>`).join('')}</div></div>`).join('');
+
+// word reduction: [full, short, IPA, example]
+const RED=[['They will','They’ll','ðeɪl','They’ll be back.'],['They are','They’re','ðeə','They’re standing in front of a table.'],['He will','He’ll','hiːl','He’ll do that tomorrow.'],['She will','She’ll','ʃiːl','She’ll do that tomorrow.'],['It will','It’ll','ˈɪtəl','It’ll be okay.'],['I have','I’ve','aɪv','I’ve done that many times.'],['I would','I’d','aɪd','I’d like a cup of tea.'],['Are not','Aren’t','ɑːnt','Aren’t they new inspectors?']];
+document.getElementById('red').innerHTML=RED.map(([f,s,i,e])=>`<tr><td>${esc(f)}</td><td><button class="w c" data-say="${esc(s)}">${esc(s)}</button></td><td class="ipa">/${esc(i)}/</td><td><button class="w" data-say="${esc(e)}"><b>${esc(s)}</b>${esc(e.slice(s.length))}</button></td></tr>`).join('');
+
+// linking: [phrase, linked IPA, final IPA]; in the second set ~x~ marks a dropped sound
+const LK1=[['Look at that!','lʊk‿ət‿ðæt','lʊk ət ðæt'],['Pick it up.','pɪk‿ɪt‿ʌp','pɪkɪtʌp'],['Come in and sit down.','kʌm‿ɪn‿ənd sɪt daʊn','kʌmɪnənd sɪt daʊn']];
+const LK2=[['last night','læs~t~ naɪt','læs naɪt'],['next week','neks~t~ wiːk','neks wiːk'],['old man','əʊl~d~ mæn','əʊl mæn'],['good morning.','ɡʊ~d~ ˈmɔːnɪŋ','ɡʊ ˈmɔːnɪŋ']];
+const dl=t=>esc(t).split('~').map((x,i)=>i%2?`<del>${x}</del>`:x).join('');
+const lk=a=>a.map(([p,m,f])=>`<div class="lkr"><button class="w" data-say="${esc(p)}">${esc(p)}</button><i>→</i><span class="ipa">/${dl(m)}/</span><i>→</i><span class="ipa fin">/${esc(f)}/</span></div>`).join('');
+document.getElementById('lk1').innerHTML=lk(LK1);
+document.getElementById('lk2').innerHTML=lk(LK2);
+
+// sounds from the IPA-Audio folder next to this file
+const toast=document.getElementById('toast');let tt;
+function msg(t){toast.textContent=t;toast.classList.add('show');clearTimeout(tt);tt=setTimeout(()=>toast.classList.remove('show'),2600)}
+let player=null,cur=null;
+function on(el){if(cur)cur.classList.remove('on');cur=el;if(el)el.classList.add('on')}
+function playPh(s,el){
+  if(ok)speechSynthesis.cancel();
+  if(player)player.pause();
+  const src=[...new Set([s,s.replace(/g/g,'ɡ'),s.replace(/r/g,'ɹ')])].map(n=>'IPA-Audio/'+encodeURIComponent(n)+'.mp3');
+  on(el);
+  const fail=()=>{el.classList.remove('on');msg('Không tìm thấy âm /'+s+'/. Kiểm tra thư mục IPA-Audio đặt cạnh file này.')};
+  const tryAt=i=>{if(i>=src.length)return fail();const a=new Audio(src[i]);player=a;a.onended=()=>el.classList.remove('on');a.onerror=()=>{if(player===a)tryAt(i+1)};a.play().catch(e=>{if(e.name==='NotAllowedError')fail()})};
+  tryAt(0);
+}
+// words and sentences: browser voice, British first
+const ok='speechSynthesis' in window;let voice=null;
+function pickVoice(){const v=speechSynthesis.getVoices().filter(v=>/^en/i.test(v.lang));voice=v.find(v=>/GB/i.test(v.lang))||v[0]||null}
+if(ok){pickVoice();speechSynthesis.onvoiceschanged=pickVoice}
+function say(t,el){
+  if(!ok){msg('Trình duyệt này không đọc được thành tiếng.');return}
+  if(player)player.pause();
+  speechSynthesis.cancel();
+  const u=new SpeechSynthesisUtterance(t);u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=.85;
+  on(el);u.onend=u.onerror=()=>el.classList.remove('on');speechSynthesis.speak(u);
+}
+
+// slide navigation
+const deck=document.getElementById('deck'),sl=[...deck.querySelectorAll('.sl')],cnt=document.getElementById('cnt'),bar=document.getElementById('bar');
+let idx=0;
+function upd(){cnt.textContent=`${idx+1} / ${sl.length}`;bar.style.width=`${(idx+1)/sl.length*100}%`}
+const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting&&e.intersectionRatio>.6){idx=sl.indexOf(e.target);upd()}},{root:deck,threshold:[.6]});
+sl.forEach(s=>io.observe(s));
+function go(i){i=Math.max(0,Math.min(sl.length-1,i));sl[i].scrollIntoView({block:'start'});idx=i;upd()}
+document.getElementById('next').onclick=e=>{e.stopPropagation();go(idx+1)};
+document.getElementById('prev').onclick=e=>{e.stopPropagation();go(idx-1)};
+document.addEventListener('keydown',e=>{
+  if(['ArrowDown','ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();go(idx+1)}
+  else if(['ArrowUp','ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();go(idx-1)}
+  else if(e.key==='Home')go(0);else if(e.key==='End')go(sl.length-1);
+});
+deck.addEventListener('click',e=>{
+  const p=e.target.closest('[data-ph]');if(p){playPh(p.dataset.ph,p);return}
+  const w=e.target.closest('[data-say]');if(w){say(w.dataset.say,w);return}
+  if(e.target.closest('button,a'))return;
+  go(idx+1);
+});
+upd();
+}
+</script>
+</body>
+</html>
