@@ -202,6 +202,7 @@ h2 em{font-style:normal;color:var(--sky)}
 <nav class="nav" aria-label="Điều hướng slide"><button id="prev" aria-label="Slide trước">↑</button><span id="cnt">1 / 1</span><button id="next" aria-label="Slide sau">↓</button></nav>
 <div class="toast" id="toast" role="status"></div>
 
+<script src="IPA-Audio/symbol-to-audio-id.js"></script>
 <script>
 {
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -241,7 +242,8 @@ function on(el){if(cur)cur.classList.remove('on');cur=el;if(el)el.classList.add(
 function playPh(s,el){
   if(ok)speechSynthesis.cancel();
   if(player)player.pause();
-  const src=[...new Set([s,s.replace(/g/g,'ɡ'),s.replace(/r/g,'ɹ')])].map(n=>'IPA-Audio/'+encodeURIComponent(n)+'.mp3');
+  const ids=window.IPA_AUDIO_ID||{};
+  const src=[...new Set([s,s.replace(/g/g,'ɡ'),s.replace(/r/g,'ɹ')])].filter(n=>n in ids).map(n=>'IPA-Audio/'+ids[n]+'.mp3');
   on(el);
   const fail=()=>{el.classList.remove('on');msg('Không tìm thấy âm /'+s+'/. Kiểm tra thư mục IPA-Audio đặt cạnh file này.')};
   const tryAt=i=>{if(i>=src.length)return fail();const a=new Audio(src[i]);player=a;a.onended=()=>el.classList.remove('on');a.onerror=()=>{if(player===a)tryAt(i+1)};a.play().catch(e=>{if(e.name==='NotAllowedError')fail()})};
