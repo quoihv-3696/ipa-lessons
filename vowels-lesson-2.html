@@ -146,7 +146,7 @@ h2 em{font-style:normal;color:var(--sky)}
 .lisbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:1em}
 .lisbar audio{width:min(100%,420px)}
 .lisbtn{border:0;border-radius:999px;background:var(--sky);color:#fff;font-weight:600;padding:0 1.3em;min-height:48px;font-size:18px}
-.lp{font-size:clamp(17px,1.35vw + .5vh,25px);line-height:2.2;max-width:62ch;margin-top:1em}
+.lp{font-size:clamp(17px,1.35vw + .5vh,25px);line-height:2.2;white-space:pre-line;max-width:62ch;margin-top:1em}
 .lp b{color:var(--sky);font-size:.75em;font-weight:600}
 .rw{display:grid;gap:.6em;margin-top:1em}
 .rw button{border:0;border-radius:16px;background:var(--skybg);text-align:left;padding:.6em 1em;min-height:44px;font-size:clamp(15px,1.15vw + .4vh,22px)}
@@ -158,7 +158,7 @@ h2 em{font-style:normal;color:var(--sky)}
 </style>
 <section class="sl">
   <h2>Listening <em>Practice</em></h2>
-  <div class="lisbar"><button class="lisbtn" id="lisbtn">▶ Nghe bài</button><audio id="lis" controls preload="metadata" src="listening-lesson-2.mp3"></audio></div>
+  <div class="lisbar"><button class="lisbtn" id="lisbtn">▶ Nghe bài</button><audio id="lis" controls preload="metadata" src="listening-lesson-2-2.mp3"></audio></div>
   <p class="lp" id="lp"></p>
   <p class="cap2">Nghe bài và điền từ còn thiếu. Bấm vào chỗ trống để hiện đáp án.</p>
 </section>
@@ -213,7 +213,7 @@ const SL=[
 ['w','ʊə',[['Tour','tʊə'],['sure','ʃʊə']],'eə',[['Air','eər'],['Care','keə'],['hair','heə'],['share','ʃeə'],['wear','weə']]]
 ];
 const ANS=['teacher','see','speak','lives','work','busy','date','kiss','abroad','miss'];
-const LISTEN='Miss Henni is an English _(1). We _(2) her at school every day. She can _(3) English, Japanese, and Korean. She was born in Thanh Hoa City, but now she _(4) in Hanoi for _(5). She is very _(6) with her job, so she doesn’t have time to _(7) anyone—she hasn’t even had her first _(8) yet. In the next five years, she is going to study _(9). I will _(10) her so much.';
+const LISTEN='Ms Henny is an English _(1). We _(2) her at school every day. She can _(3) English, Japanese, and Korean. She was born in Thanh Hoa City, but now she _(4) in Hanoi because of her _(5). She is very _(6) with her job, so she doesn’t have time to _(7) anyone. She hasn’t even had her first _(8) yet.\nWithin the next five years, she is going to study _(9). I will _(10) her so much.';
 // answer key derived from the transcription; mark as suggested
 const REWRITE=[
 ['maɪ neɪm ɪz ˈpiːtə. aɪ æm naɪn jɪəz əʊld. aɪ æm ə ˈstjuːdənt.','My name is Peter. I am nine years old. I am a student.'],
@@ -257,9 +257,9 @@ document.getElementById('eg-l').innerHTML=['iː','ɑː','ɔː','uː','ɜː'].map
 document.getElementById('mix').innerHTML=[['ɪ','ə','ɪə'],['e','ɪ','eɪ'],['ə','ʊ','əʊ'],['a','ʊ','aʊ']].map(([x,y,z])=>`${vkey(x)}<span>+</span>${vkey(y)}<span>→</span>${vkey(z)}`).join('<span style="width:100%"></span>');
 document.getElementById('lp').innerHTML=esc(LISTEN).replace(/_\((\d+)\)/g,(m,n)=>`<button class="bl" data-a="${esc(ANS[n-1])}" aria-label="Chỗ trống ${n}, bấm để xem đáp án">(${n})</button>`);
 document.getElementById('rw').innerHTML=REWRITE.map(([i,t])=>`<button data-rw="${esc(t)}"><span class="ipa">/${esc(i)}/</span><span class="ans" hidden>${esc(t)}</span></button>`).join('');
-// listening track: listening-lesson-2.mp3 next to this file
+// listening track: listening-lesson-2-2.mp3 next to this file
 const lis=document.getElementById('lis'),lisbtn=document.getElementById('lisbtn');
-lisbtn.onclick=()=>{if(lis.paused){if(ok)speechSynthesis.cancel();lis.play().catch(()=>msg('Không tìm thấy file listening-lesson-2.mp3 đặt cạnh file này.'))}else lis.pause()};
+lisbtn.onclick=()=>{if(lis.paused){if(ok)speechSynthesis.cancel();lis.play().catch(()=>msg('Không tìm thấy file listening-lesson-2-2.mp3 đặt cạnh file này.'))}else lis.pause()};
 lis.onplay=()=>lisbtn.textContent='❚❚ Tạm dừng';lis.onpause=lis.onended=()=>lisbtn.textContent='▶ Nghe bài';
 // audio from the IPA-Audio folder next to this file
 const toast=document.getElementById('toast');let tt;
