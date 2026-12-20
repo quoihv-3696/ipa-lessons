@@ -204,6 +204,7 @@ h2 em{font-style:normal;color:var(--sky)}
 
 <script src="IPA-Audio/symbol-to-audio-id.js"></script>
 <script src="IPA-Audio/mouth-picture-popover.js"></script>
+<script src="pick-best-english-voice.js"></script>
 <script>
 {
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -252,7 +253,7 @@ function playPh(s,el){
 }
 // words and sentences: browser voice, British first
 const ok='speechSynthesis' in window;let voice=null;
-function pickVoice(){const v=speechSynthesis.getVoices().filter(v=>/^en/i.test(v.lang));voice=v.find(v=>/GB/i.test(v.lang))||v[0]||null}
+function pickVoice(){voice=window.pickBestEnglishVoice?pickBestEnglishVoice():null} // pick-best-english-voice.js: female, British first
 if(ok){pickVoice();speechSynthesis.onvoiceschanged=pickVoice}
 function say(t,el){
   if(!ok){msg('Trình duyệt này không đọc được thành tiếng.');return}
